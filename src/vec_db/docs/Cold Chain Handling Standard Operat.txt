@@ -1,0 +1,88 @@
+Cold Chain Handling: Standard Operating Procedure (SOP)  
+Version: 3.2  
+Issued by: Cold Chain Operations, Global Logistics HQ  
+Effective Date: April 2024  
+
+1. Purpose  
+To ensure the integrity of temperature-sensitive cargo during storage, transportation, and handling in accordance with WHO, GDP, and IATA standards.
+
+2. Scope  
+Applicable to all personnel, equipment, facilities, and third-party vendors involved in cold chain logistics — including pharmaceutical, perishable, and biologically sensitive shipments.
+
+3. Temperature Ranges and Categories  
+• Frozen (-25°C to -15°C)  
+• Refrigerated (2°C to 8°C)  
+• Controlled Ambient (15°C to 25°C)  
+• Cryogenic (below -150°C using liquid nitrogen)  
+
+4. Packaging Protocols  
+• Only use validated passive/active packaging systems.  
+• Thermal blankets, gel packs, dry ice, and phase change materials must meet IATA PI requirements.  
+• Pre-conditioning of packages (4–6 hours before dispatch) is mandatory.  
+• Payload must never contact coolant directly.  
+• Use tamper-evident seals on all boxes.  
+
+5. Labelling Requirements  
+• Must be marked with “Time and Temperature Sensitive” label.  
+• Include handling symbols such as “Keep Refrigerated”, “Do Not Freeze”, etc.  
+• UN3373 label is required for biological substances.  
+• Cryogenic shipments must be labeled “Asphyxiant Gas Risk” and “Non-Spillable”.  
+
+6. Storage Guidelines  
+• Warehouses must have segregated temperature zones with calibrated sensors.  
+• Data loggers and alarms must be installed in each cold room.  
+• Backup generators and temperature failover plans must be operational.  
+• Daily logs and 24x7 monitoring required.  
+• FIFO (First-In-First-Out) method must be used for stock rotation.  
+
+7. Transportation Protocol  
+• Vehicles must be ATP-certified and fitted with temperature monitors.  
+• Door opening time must be minimized (< 2 mins).  
+• GPS and temperature data must be logged every 5 minutes.  
+• Dry ice limits must comply with IATA PI 954 if by air.  
+• External temperature must never exceed -5°C to +30°C during transit.
+
+8. Handling at Airports and Ports  
+• Cold storage must be available at transit points.  
+• Tarmac time should not exceed 20 minutes.  
+• Avoid exposure to direct sunlight or rain.  
+• Use insulated dollies or active containers like Envirotainer.  
+• Hand-off points should be documented with time, condition, and temperature.
+
+9. Temperature Excursions  
+• Define excursion limits and corrective action thresholds per shipment.  
+• Minor excursions (<2 hours) require deviation report.  
+• Major excursions must be reported within 1 hour to QA and client.  
+• Root Cause Analysis (RCA) is mandatory for repeat excursions.  
+
+10. Documentation  
+• Each shipment must include:  
+   - Packing checklist  
+   - Calibration certificates  
+   - Temperature loggers  
+   - MSDS (for dry ice or pharma)  
+• Retention of logs for minimum 2 years.  
+• Use digital Chain of Custody (CoC) apps if available.  
+
+11. Training and Qualification  
+• All cold chain handlers must be trained every 12 months.  
+• Records of training and certifications must be maintained.  
+• Staff must be qualified in GDP, WHO Annex 9, and IATA Chapter 17.  
+
+12. Audits and Compliance  
+• Internal audits quarterly.  
+• Vendor audits bi-annually.  
+• CAPA required for any deviation > Grade 2.  
+• Comply with ISO 13485, WHO GDP, and FDA 21 CFR Part 11.
+
+13. Emergency Handling  
+• SOP must include emergency transfer plans (alternate warehouse/vehicle).  
+• Contact list for cold chain emergencies must be 24x7 reachable.  
+• Mobile generators, ice boxes, and thermal containers must be available.  
+• Escalation must be initiated within 30 minutes of detected failure.
+
+14. References  
+• WHO Annex 9: Model Guidance for the Storage and Transport of Time and Temperature–Sensitive Pharmaceutical Products  
+• IATA Chapter 17: Temperature Control Regulations  
+• ISO 13485: Medical Devices  
+• US FDA Title 21 CFR Part 11  

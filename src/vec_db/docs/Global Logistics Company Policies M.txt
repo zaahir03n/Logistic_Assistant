@@ -1,0 +1,99 @@
+Global Logistics Company Policies Manual  
+Version: 6.0  
+Issued by: Global Corporate Compliance & HR Department  
+Effective Date: March 2024  
+
+1. Purpose  
+To define the policies that govern employee behavior, corporate ethics, and operational standards across all global locations. These policies ensure legal compliance, protect company assets, and foster a safe, inclusive, and productive work environment.
+
+2. Scope  
+Applies to all full-time, part-time, contractual, and outsourced employees, including interns, consultants, and remote staff. Also applicable to third-party vendors where stated.
+
+3. Code of Conduct  
+• Employees must maintain honesty, integrity, and professionalism at all times.  
+• Discrimination or harassment based on gender, age, race, religion, or disability is strictly prohibited.  
+• Conflicts of interest must be disclosed immediately.  
+• Bribery, corruption, or facilitation payments are not tolerated.  
+• Use of company assets (vehicles, laptops, data) for personal gain is prohibited.  
+
+4. Work Hours and Attendance  
+• Standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.  
+• Flexible/hybrid schedules may apply with managerial approval.  
+• Late arrivals exceeding 15 minutes on more than 3 occasions per month require HR counseling.  
+• Absences must be logged in the HRMS and supported with a medical certificate if over 2 days.  
+
+5. Leave Policy  
+• Annual Leave: 25 working days per calendar year.  
+• Sick Leave: 10 days/year with carryover allowed up to 5 days.  
+• Maternity Leave: 90 days paid. Paternity Leave: 10 days paid.  
+• Emergency and bereavement leave up to 5 days.  
+• All leaves must be pre-approved through the Leave Management System (LMS).  
+
+6. Remote Work and Internet Usage  
+• Employees may work remotely for up to 3 days/week unless role-specific exceptions apply.  
+• Company VPN must be used for accessing internal resources.  
+• Downloading pirated or unauthorized software is prohibited.  
+• Social media usage must not interfere with work or disclose confidential information.  
+
+7. Expense Reimbursement  
+• Claims for travel, lodging, and client entertainment must be submitted within 14 days.  
+• All expenses must include receipts and be business-related.  
+• Daily per diem limits vary by country and are outlined in the Travel Policy.  
+• Misuse of claims can lead to disciplinary action.  
+
+8. Anti-Harassment Policy  
+• Zero-tolerance policy against sexual, verbal, and psychological harassment.  
+• Complaints may be submitted confidentially to the HR grievance cell.  
+• Investigations will be conducted within 10 working days.  
+• Disciplinary action may range from counseling to termination.  
+
+9. Data Privacy and Protection  
+• Employees must comply with GDPR, CCPA, and other applicable regulations.  
+• Personally Identifiable Information (PII) must be encrypted at rest and in transit.  
+• Access to sensitive data is role-based and logged.  
+• Breaches must be reported within 4 hours to the Data Protection Officer (DPO).  
+
+10. Cybersecurity and Access Control  
+• Passwords must be complex and updated every 90 days.  
+• Multi-factor authentication (MFA) is mandatory for all remote systems.  
+• Phishing simulations will be conducted quarterly.  
+• Unauthorized access attempts will trigger security reviews.  
+
+11. Ethics and Whistleblower Protection  
+• Employees are encouraged to report violations of law or policy.  
+• Anonymous reporting channels are available through the Ethics Helpline.  
+• Whistleblowers will be protected from retaliation.  
+• Investigations will be concluded within 30 days unless escalated.  
+
+12. Intellectual Property (IP)  
+• All inventions, code, and materials developed during employment remain the property of the company.  
+• Employees must not disclose proprietary information without written consent.  
+• Violations are subject to legal action under IP law.  
+
+13. Workplace Safety  
+• All employees must comply with OSHA and local safety guidelines.  
+• Safety drills (fire, earthquake, lockdown) will be conducted biannually.  
+• Hazardous incidents must be reported immediately to the Safety Officer.  
+• Personal Protective Equipment (PPE) must be worn in designated zones.  
+
+14. Termination and Exit Process  
+• Resignation requires 30 days' notice.  
+• Exit interviews are mandatory.  
+• Company property must be returned and data wiped upon separation.  
+• Final settlement is released within 15 working days of exit.  
+
+15. Policy Violations and Disciplinary Action  
+• Violations may lead to warnings, suspension, or termination.  
+• HR and Legal departments jointly handle investigations.  
+• A record of disciplinary action will be maintained in the employee’s file.  
+
+16. Review and Updates  
+• This policy manual is reviewed annually by the Compliance Committee.  
+• Amendments are communicated via email and HR portal updates.  
+• Employees are expected to stay updated with the latest versions.  
+
+17. References  
+• International Labor Organization (ILO) Guidelines  
+• GDPR, HIPAA, ISO 27001  
+• Equal Employment Opportunity Commission (EEOC)  
+• Local Employment and Wage Acts (per region)  

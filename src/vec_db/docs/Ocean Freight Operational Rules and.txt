@@ -1,0 +1,91 @@
+Ocean Freight Operational Rules and Compliance Manual  
+Version: 5.2  
+Issued by: Global Ocean Freight Operations Division  
+Effective Date: January 2024  
+
+1. Purpose  
+This document provides rules, operational standards, and safety protocols for handling and shipping ocean freight. It ensures consistent global operations and compliance with international maritime regulations.
+
+2. Scope  
+Applies to all ocean freight shipments booked, consolidated, loaded, or received under our global logistics network. This includes operations staff, shipping agents, freight forwarders, customs brokers, port handlers, and clients.
+
+3. Cargo Booking  
+• All bookings must be registered in the Freight Management System (FMS) 7 days prior to estimated sailing date.  
+• Full Container Load (FCL) and Less-than-Container Load (LCL) bookings must be clearly indicated.  
+• Cut-off for shipping instructions (SI) is 48 hours before vessel cut-off.  
+• Commodity declaration must include accurate HS Codes, volume, and hazardous status.  
+
+4. Container Standards  
+• Only ISO-certified containers may be used.  
+• Containers must be inspected for damage, odor, contamination, and rust.  
+• Doors must seal properly and locking mechanisms should be tested.  
+• For reefer containers: verify PTI (Pre-trip Inspection) tag and temperature settings.  
+
+5. Cargo Packaging and Loading  
+• Heavy cargo (>1 ton per pallet) must be evenly distributed and floor-loaded with dunnage.  
+• Wooden packaging must comply with ISPM-15 regulations (heat treated and stamped).  
+• Use moisture barriers or desiccants for electronics and garments.  
+• Hazardous goods must be packed per IMDG code with relevant placards and segregation.  
+• CTU (Cargo Transport Unit) packing checklist must be completed for each FCL.  
+
+6. VGM (Verified Gross Mass)  
+• As per SOLAS regulations, VGM must be submitted prior to container gate-in.  
+• VGM must be certified using Method 1 (weighing packed container) or Method 2 (calculated method).  
+• Containers without VGM will not be loaded onto vessels.  
+
+7. Dangerous Goods (DG)  
+• Only IMDG-certified personnel can approve DG bookings.  
+• DG declaration (DGD) and MSDS must be submitted with SI.  
+• Cargo must comply with UN markings, hazard class labels, and emergency response info.  
+• Segregation rules apply: Oxidizers must not be stowed next to flammables.  
+
+8. Reefer and Special Cargo  
+• Reefer cargo must have temperature range, humidity, and ventilation set in SI.  
+• Monitor reefer temperature remotely using IoT tracking when applicable.  
+• Flat racks and open-top containers require lashings and tarpaulins.  
+• Out-of-gauge (OOG) cargo must include drawings, weight distribution, and center of gravity.  
+
+9. Port and Terminal Handling  
+• All containers must pass through port scanning (X-ray/NSP).  
+• Customs hold, inspection, or quarantine status must be updated in FMS.  
+• Port demurrage or detention must be tracked to avoid financial penalties.  
+• Cutoff for stuffing: 24 hours before vessel sailing.  
+
+10. Shipping Documents  
+• Bill of Lading (B/L) must be issued with shipper, consignee, notify party, cargo description, and freight terms.  
+• Types of B/L: Original, Express, Telex Release, Seaway Bill.  
+• Must be compliant with UCP 600 and Incoterms 2020.  
+• Cargo Manifest, Invoice, Packing List, and Export Licenses must be archived.  
+
+11. Customs and Clearance  
+• Accurate declaration of product value, volume, and tariff codes required.  
+• Use Authorized Economic Operator (AEO) and pre-clearance where possible.  
+• Document discrepancies may lead to cargo seizures or delays.  
+• Port Health and Quarantine inspections must be scheduled proactively for perishable goods.  
+
+12. Container Tracking and Visibility  
+• Each container must be tracked from origin to POD (Port of Discharge) using EDI or IoT sensors.  
+• Milestones: Gate In, Loaded on Vessel, Transshipment, Discharged, Out-Gated.  
+• Clients must receive proactive alerts in case of transshipment delays.  
+
+13. Claims and Incident Reporting  
+• Cargo damage, loss, or pilferage must be documented with photos, surveyor report, and timestamp.  
+• Claims must be submitted within 14 days of POD discharge.  
+• Carrier liability: Per Hague-Visby Rules (approx. $500 per package unless otherwise insured).  
+
+14. Compliance  
+• Operations must align with IMO, IMDG, SOLAS, MARPOL, and local port authority rules.  
+• All contracts must include Force Majeure, Carrier Liability, and Indemnity clauses.  
+• Violations or data falsification may lead to blacklisting and legal action.  
+
+15. Sustainability and Green Shipping  
+• Prefer carriers participating in the Clean Cargo Working Group (CCWG).  
+• Track carbon footprint via TEU-km and vessel emission index.  
+• Encourage clients to consolidate LCLs into FCL to reduce emissions.  
+
+16. References  
+• SOLAS (Safety of Life at Sea)  
+• IMDG Code (International Maritime Dangerous Goods)  
+• Incoterms 2020  
+• UCP 600 for Documentary Credits  
+• ISPM-15 (wood packaging compliance)  

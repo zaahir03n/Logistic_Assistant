@@ -1,0 +1,105 @@
+Air Freight Rules and Compliance Manual  
+Version: 4.1  
+Issued by: Global Logistics Air Operations Division  
+Effective Date: February 2024  
+
+1. Purpose  
+This manual outlines the regulations, procedures, and safety protocols governing air freight shipments. It aims to ensure compliance with IATA, ICAO, and local aviation authorities while facilitating safe, efficient, and timely cargo movement through air channels.
+
+2. Scope  
+Applies to all air freight shipments managed by our company or its partners, including cargo agents, freight forwarders, ground handling teams, and airline liaisons across origin and destination hubs.
+
+3. General Requirements  
+• All shipments must be booked with an Air Waybill (AWB) issued by an IATA-authorized agent.  
+• Shipper and consignee information must be accurate and complete.  
+• Cargo must be screened according to Regulated Agent or Known Shipper standards.  
+• Dimensions and gross weight must be declared truthfully to avoid load plan rejection.  
+
+4. Acceptable Cargo Categories  
+• General cargo  
+• Temperature-controlled perishables  
+• Pharmaceuticals (must follow GDP guidelines)  
+• Dangerous goods (if compliant with IATA DGR)  
+• Live animals (following LAR manual)  
+• Human remains (in certified containers)  
+• High-value cargo (with security clearance)  
+
+5. Prohibited and Restricted Items  
+• Explosives and ammunition not covered by IATA UN codes  
+• Corrosive chemicals without Class 8 labeling  
+• Flammable liquids exceeding 1L per unit (unless exempt)  
+• Unlabeled lithium batteries  
+• Illegal wildlife, narcotics, radioactive substances  
+• Magnetic materials over 0.00525 gauss at 4.6m  
+
+6. Packaging and Labeling  
+• All cargo must be packed to withstand turbulence and pressure changes.  
+• Fragile items must be labeled clearly and cushioned with internal bracing.  
+• Temperature-sensitive goods must have “Time and Temperature Sensitive” labels.  
+• Dangerous Goods (DG) must have UN ID, hazard labels, and shipper’s declaration.  
+• Overlength pieces (>300 cm) must be tagged with center-of-gravity markers.  
+
+7. Booking and Documentation  
+• Submit bookings via EDI or the central cargo portal.  
+• Finalize AWB details at least 6 hours before Estimated Time of Departure (ETD).  
+• Accompanying documents: invoice, packing list, certificate of origin, export license.  
+• e-AWB preferred; printed copies needed for destinations without e-AWB support.  
+
+8. Security Screening  
+• All cargo must undergo security screening using x-ray, ETD (explosive trace), or canine units.  
+• Any alarms must be resolved before acceptance.  
+• Screened status must be logged in the Cargo Management System (CMS).  
+• Random secondary screening applies to unknown shippers.  
+
+9. Temperature-Controlled Shipments  
+• Must be booked under appropriate ULDs (e.g., Envirotainer, CSafe).  
+• Dry ice must be declared and handled per IATA PI 954.  
+• Payload temperature range must be documented and validated pre-flight.  
+• Pre-conditioning of passive containers is required at origin.  
+
+10. Dangerous Goods (DG)  
+• Only IATA-trained personnel may accept or handle DG cargo.  
+• DG checklist must be completed at acceptance.  
+• Packages must pass drop test and leakproof standards.  
+• Any misdeclared DG will result in penalties and possible blacklisting of the shipper.  
+
+11. Transit and Ground Handling  
+• Use ULD tags and barcodes for tracking cargo within airport terminals.  
+• Build-up and break-down zones must follow the 4-hour SLA for connecting flights.  
+• All ULDs must be netted and weighed before being moved to the tarmac.  
+• Offloading priority given to pharma, perishables, and VUN (valuable, urgent, and newsworthy) cargo.  
+
+12. Flight Manifest and Load Planning  
+• Cargo must be distributed to maintain aircraft center of gravity.  
+• DG cargo cannot be stored next to food or temperature-sensitive goods.  
+• ULDs must be scanned into the flight manifest system at least 1 hour pre-loading.  
+• Weight and balance sheet must be approved by the Load Master.  
+
+13. Customs and Import Rules  
+• All inbound air cargo is subject to customs clearance based on destination country rules.  
+• Consolidated shipments must include House AWB breakouts.  
+• Non-declared goods are subject to seizure and fines.  
+• Certain countries require pre-arrival manifest filing (e.g., AMS, ISF, ACI).  
+
+14. Service Levels  
+• Standard air freight transit time: 2–5 days  
+• Express or Priority: 1–2 days (guaranteed uplift)  
+• Cold Chain and Pharma: 3–7 days with monitored lanes  
+• All SLA breaches must be logged and reviewed monthly  
+
+15. Incident Reporting  
+• Cargo damage or misrouting must be reported within 2 hours of discovery.  
+• Photos, incident form, and airline escalation are required.  
+• Loss or theft must be escalated to Cargo Security within 24 hours.  
+
+16. Compliance and Training  
+• All staff involved in air freight must undergo IATA CAT 6 training annually.  
+• Audits will be conducted twice a year by internal QA and airline partners.  
+• Non-compliance will result in system blacklisting and/or temporary suspension.  
+
+17. References  
+• IATA Dangerous Goods Regulations (DGR)  
+• IATA Live Animals Regulations (LAR)  
+• ICAO Annex 17 – Aviation Security  
+• GDP Guidelines for Pharmaceutical Transport  
+• ISO 28000: Security Management in Supply Chain  

@@ -1,0 +1,93 @@
+Packaging Guidelines for Logistics and Freight Operations  
+Version: 2.5  
+Issued by: Global Logistics Quality & Packaging Team  
+Effective Date: March 2024  
+
+1. Purpose  
+The purpose of this document is to ensure that all goods shipped through our logistics network are packed safely, efficiently, and in compliance with international standards. Proper packaging minimizes transit damage, prevents pilferage, and ensures regulatory compliance.  
+
+2. Scope  
+These guidelines apply to all customers, vendors, freight forwarders, warehouse personnel, and packaging vendors engaged with inbound and outbound shipments via air, ocean, road, or rail.  
+
+3. General Packaging Requirements  
+• All items must be packaged to withstand multiple modes of handling (forklift, manual, conveyor).  
+• Primary packaging must contain the product securely and prevent contamination.  
+• Secondary packaging must provide structural support and stacking strength.  
+• Outer cartons must be made of at least 5-ply corrugated cardboard.  
+• Use edge protectors and corner boards for all palletized goods.  
+• Use stretch film or banding to secure cartons to pallets.  
+
+4. Labeling  
+• Each package must be labeled with shipment ID, consignee name, and origin-destination codes.  
+• For export shipments, HS Code and country of origin must be printed.  
+• Orientation arrows required for liquids and fragile cargo.  
+• Labels must be waterproof and fade-resistant.  
+• Lithium battery labels, if applicable, must meet IATA Section II or IB labeling rules.  
+
+5. Palletization  
+• Use standard 4-way entry wooden or plastic pallets (1000mm x 1200mm or 40"x48").  
+• Max weight per pallet must not exceed 1000 kg unless specially approved.  
+• No overhang is permitted; goods must not exceed pallet footprint.  
+• Stretch wrap should cover a minimum of 5 layers including the base.  
+• Do not stack different types of products on the same pallet unless separated with slip sheets.  
+
+6. Fragile Goods  
+• Fragile items (glass, ceramics, electronics) must be bubble-wrapped and placed in inner cartons.  
+• Minimum 2 inches of cushioning from all sides is required.  
+• Use "FRAGILE – HANDLE WITH CARE" labels in red.  
+• Shock indicators or tilt sensors must be affixed on high-value or critical fragile cargo.  
+
+7. Liquid Shipments  
+• Seal all containers with tamper-evident caps.  
+• Use leak-proof liners and absorbent materials.  
+• All drums must have bungs tightly secured and labeled.  
+• Place liquids in upright position only.  
+• Do not mix chemicals with food or cosmetics.  
+
+8. Cold Chain Shipments  
+• Use pre-qualified insulated shippers.  
+• Include gel packs, dry ice, or phase change materials depending on transit duration.  
+• Temperature monitors must be included inside packaging and near product.  
+• Use “Temperature Sensitive” and “Do Not Freeze” labels where appropriate.  
+• Validate packaging performance for 48–72 hour transit range.  
+
+9. Dangerous Goods Packaging  
+• Use UN-certified drums, boxes, or jerricans.  
+• Apply required hazard class labels and UN ID markings.  
+• Double packaging is mandatory for infectious substances (Category A).  
+• Absorbent material required for Class 3 and Class 8 goods.  
+• Refer to IATA PI, IMDG, or ADR codes for specific instructions.  
+
+10. Returnable Packaging  
+• For B2B or recurring shipments, use returnable dunnage like plastic totes, crates, and bins.  
+• Each returnable package must have a serial ID and RFID label.  
+• Vendor-managed inventory (VMI) models should align with packaging reuse cycles.  
+
+11. Packaging Validation and Drop Testing  
+• All new packaging designs must pass ISTA-3A drop test from 1.2 meters (edges, corners, faces).  
+• Compression test for stacked cartons – must withstand 5x own weight for 24 hours.  
+• Water spray resistance for outer packaging intended for wet ports.  
+• Pre-shipment inspection checklists must be documented.  
+
+12. Documentation Requirements  
+• Submit Packaging Design Form (PDF-03-2024) for every new product shipment.  
+• Include MSDS, UN packaging certificates, or thermal qualification reports if required.  
+• Photographic documentation of packed units before dispatch is mandatory for insurance validation.  
+
+13. Sustainability Guidelines  
+• Prefer recycled cardboard and FSC-certified materials.  
+• Avoid expanded polystyrene (EPS); use molded pulp or biodegradable foam instead.  
+• Reusable crates should be tracked via ERP.  
+• Minimize air gaps to reduce dimensional weight.  
+
+14. Non-Compliance Penalties  
+• Rejected packaging will incur repacking charges.  
+• Recurring violations will be escalated to vendor quality audits.  
+• Shipment delays caused due to poor packaging will not be compensated.  
+
+15. References  
+• International Safe Transit Association (ISTA) protocols  
+• UN Recommendations on the Transport of Dangerous Goods  
+• ISO 22382: Packaging and Labelling Standards  
+• IATA Packaging Guidelines for Section II batteries  
+• Amazon SIOC and ISTA-6 requirements for e-commerce  

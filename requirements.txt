@@ -1,0 +1,27 @@
+langgraph
+langchain
+openai
+python-dotenv
+
+# Vector DB
+faiss-cpu
+sentence-transformers
+
+# Web server / API (optional but recommended)
+fastapi
+uvicorn
+
+# For embeddings
+numpy
+
+# Tools
+requests
+
+# Optional: if you plan to run Streamlit UI laterll 
+streamlit
+
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain_huggingface

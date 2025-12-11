@@ -1,0 +1,107 @@
+Warehouse Safety Rules and Procedures  
+Version: 3.3  
+Issued by: Global Logistics Safety Compliance Team  
+Effective Date: April 2024  
+
+1. Purpose  
+The purpose of this manual is to outline standardized safety procedures for all warehouse environments operated or contracted by the organization. The goal is to minimize occupational hazards, prevent injuries, and ensure compliance with international warehouse safety standards.  
+
+2. Scope  
+Applies to all warehouse employees, visitors, forklift operators, material handlers, quality inspectors, and third-party contractors.  
+
+3. General Rules  
+• Smoking, vaping, and open flames are strictly prohibited within the warehouse perimeter.  
+• Safety signs must be obeyed at all times.  
+• Only authorized personnel may enter designated storage or machine operation areas.  
+• No food or drink allowed in the warehouse floor.  
+• Use designated walkways; do not cut through pallet aisles or loading zones.  
+
+4. Personal Protective Equipment (PPE)  
+• Hard hats, high-visibility vests, and safety shoes are mandatory at all times.  
+• Hearing protection must be used in noisy zones (>85 dB).  
+• Gloves must be worn when handling sharp objects or chemicals.  
+• Face shields required when cutting metal or operating grinders.  
+
+5. Forklift and Material Handling Safety  
+• Forklift operators must be certified and retrained annually.  
+• Conduct a pre-operation inspection before every shift (tires, forks, horn, brakes).  
+• Speed limit inside warehouse: 8 km/h.  
+• No passengers allowed on forklifts.  
+• Never park forklifts in front of emergency exits or fire extinguishers.  
+• Operators must yield to pedestrians.  
+
+6. Pallet Storage and Stacking  
+• Pallets must be stacked evenly, with no overhang.  
+• Do not stack pallets more than 5 high unless racking system supports it.  
+• Use load-bearing racks only for approved weights.  
+• Broken pallets must be removed from circulation immediately.  
+• Heavy goods should always be placed on lower levels.  
+
+7. Fire Safety  
+• Fire exits must be unobstructed at all times.  
+• Fire drills must be conducted once every quarter.  
+• Employees must know the location of fire extinguishers, hoses, and alarms.  
+• All extinguishers must be inspected monthly and tagged.  
+• In case of fire, evacuate first, then alert emergency services.  
+
+8. Emergency Response Plan  
+• First Aid kits are located at the entrance, packing zone, and supervisor desk.  
+• Emergency contacts are displayed at all workstations.  
+• Trained first responders must wear visible ID tags.  
+• Report injuries immediately to the Safety Officer, regardless of severity.  
+• AED (defibrillator) devices are installed near the admin office.  
+
+9. Chemical and Spill Handling  
+• All chemicals must be stored with secondary containment.  
+• MSDS sheets must be available for all chemical substances.  
+• In case of a spill, follow the “Stop–Contain–Report–Clean” protocol.  
+• Only trained personnel may handle chemical neutralization.  
+• Spill kits must be fully stocked and inspected weekly.  
+
+10. Equipment and Tool Safety  
+• Only trained employees may use power tools, dock levelers, or conveyors.  
+• Inspect tools before use for signs of damage or wear.  
+• Lockout–Tagout (LOTO) procedures must be followed for all repairs.  
+• Never leave tools unattended on elevated surfaces.  
+
+11. Electrical Safety  
+• No unauthorized access to electrical panels.  
+• Cords and outlets must be grounded and free from damage.  
+• Do not overload circuits or use daisy-chained extension cords.  
+• Wet hands or standing water are strict no-go near panels.  
+
+12. Housekeeping and Cleanliness  
+• Aisles and exits must be clear at all times.  
+• Clean spills immediately to avoid slip hazards.  
+• Trash must be disposed of in labeled bins.  
+• Pallet debris and broken equipment should be collected at end of shift.  
+
+13. Visitor Safety  
+• All visitors must sign in at the security gate and wear PPE.  
+• Visitors must be escorted at all times.  
+• No photography or mobile phone usage inside the warehouse.  
+
+14. Incident Reporting  
+• All incidents, including near-misses, must be logged in the Incident Report Form within 24 hours.  
+• Investigations are to be conducted by the Safety Committee.  
+• Action items must be tracked until resolution.  
+
+15. Audits and Inspections  
+• Weekly safety walk-throughs must be conducted by shift leads.  
+• Quarterly internal audits and external compliance inspections are mandatory.  
+• All violations are recorded in the Safety Audit Log and escalated.  
+
+16. Safety Training  
+• Mandatory induction training for all new joiners.  
+• Annual refresher courses required for all warehouse staff.  
+• Forklift, fire safety, spill response, and first aid training must be completed.  
+
+17. Disciplinary Measures  
+• Repeated violations of safety policy may result in warnings, suspension, or termination.  
+• Gross negligence resulting in injury or damage is grounds for dismissal.  
+
+18. References  
+• OSHA 1910 General Industry Standards  
+• ISO 45001 Occupational Health and Safety  
+• National Fire Protection Association (NFPA)  
+• ANSI MH31.1 Pallet Storage Standard  

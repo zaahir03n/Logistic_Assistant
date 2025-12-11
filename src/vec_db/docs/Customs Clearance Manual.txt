@@ -1,0 +1,106 @@
+Customs Clearance Manual  
+Version 4.0  
+Issued by: Global Trade Compliance Team  
+Effective Date: March 2024  
+
+1. Introduction  
+This manual outlines the policies, procedures, and documentation requirements for clearing goods through international customs authorities. It applies to all importers, exporters, brokers, and freight forwarders operating under our logistics network.  
+
+Customs compliance is critical to avoid delays, penalties, seizures, and reputational damage.  
+
+2. Documentation Required for Clearance  
+To initiate customs clearance, the following documents must be prepared accurately:
+
+• Commercial Invoice  
+• Packing List  
+• Bill of Lading (BOL) or Air Waybill (AWB)  
+• Import/Export License (as applicable)  
+• Certificate of Origin  
+• Insurance Certificate  
+• Harmonized System (HS) Code declaration  
+• Any special regulatory certificates (e.g., phytosanitary, fumigation, MSDS)  
+
+All submitted documents must match the cargo details and be compliant with local customs formats.  
+
+3. Import Process  
+Step 1: Pre-Arrival Filing  
+• Submit electronic manifest at least 48 hours before vessel arrival (for ocean freight) or 6 hours before flight arrival (for air cargo).  
+• Provide Importer Security Filing (ISF) data in countries like the U.S.  
+
+Step 2: Declaration  
+• File import declaration via single window or customs portal using correct HS codes and values.  
+• Pay applicable duties, VAT, or GST via the customs banking module.  
+
+Step 3: Risk Assessment  
+• Customs will assess shipments based on risk profiles. High-risk cargo may be flagged for inspection or additional documentation.  
+
+Step 4: Clearance  
+• Upon acceptance, customs will issue release note or delivery order.  
+• Forwarder can proceed with physical delivery after terminal handling charges are cleared.  
+
+4. Export Process  
+Step 1: Booking & Documentation  
+• Ensure export license and any restricted goods approvals are available.  
+• Prepare the Commercial Invoice, Packing List, and Shipping Instructions.  
+
+Step 2: Declaration  
+• Submit export declaration in the customs portal and validate against shipping manifest.  
+• Dangerous goods must be declared in accordance with IATA or IMDG codes.  
+
+Step 3: Inspection  
+• Random or high-risk inspections may occur at origin port or bonded warehouse.  
+
+Step 4: Shipment  
+• Once cleared, cargo can be loaded for export. Customs seal must be affixed where required.  
+
+5. Special Cargo Categories  
+• Perishable Goods: Must move under expedited or green channel where available.  
+• Pharmaceuticals: Require temperature logs, import licenses, and Health Ministry NOC.  
+• Electronics: Often subject to valuation audits to prevent under-invoicing.  
+• Dual Use Goods: Must follow Wassenaar Arrangement or other strategic control frameworks.  
+
+6. Trade Agreements and Duty Benefits  
+Where trade agreements exist (e.g., GCC Unified Customs Law, EU–UK Trade and Cooperation Agreement, USMCA), ensure:  
+
+• Correct Certificate of Origin format is used  
+• Product qualifies based on rules of origin  
+• Exporter has Registered Exporter (REX) or Authorized Economic Operator (AEO) status  
+
+7. Customs Valuation  
+• Transaction Value Method is preferred: price actually paid plus freight, insurance, commissions  
+• If TV is rejected, fallback methods include deductive, computed, or residual valuation  
+
+All invoices must reflect arm’s-length pricing and currency declarations.  
+
+8. Inspection and Post-Clearance Audit  
+• Customs reserves the right to perform inspections at any time  
+• Scans may be conducted at port, CFS, or warehouse  
+• Post-clearance audits may occur up to 5 years after entry  
+• Retain documentation for a minimum of 6 years for audit purposes  
+
+9. Penalties and Violations  
+• Misdeclaration of HS Code: Fines up to 200% of duty  
+• Undervaluation: Seizure and prosecution  
+• Non-compliance with licensing: Shipment rejection and blacklist  
+• Repeat offenses: Suspension of importer/exporter code  
+
+10. Technology Systems Used  
+• Customs Clearance is performed via national single window systems  
+  Examples:  
+  • UAE – eMirsal II  
+  • India – ICEGATE  
+  • EU – TARIC and CHIEF  
+• Smart scanning, AI-based risk profiling, and blockchain entries are becoming standard  
+
+11. Roles and Responsibilities  
+• Importer: Accuracy of documents and payment of duties  
+• Customs Broker: Declaration and communication with customs  
+• Forwarder: Booking, handling, and final mile delivery  
+• QA Team: Internal compliance auditing  
+
+12. References  
+• Revised Kyoto Convention  
+• WTO Customs Valuation Agreement  
+• WCO HS Nomenclature  
+• National customs acts and amendments  
+• GCC Unified Customs Law  

@@ -1,0 +1,104 @@
+Dangerous Goods (DG) Handling and Transportation Policy  
+Version 5.1  
+Issued by: Health, Safety, Security, and Environment (HSSE) Department  
+Effective: February 2024  
+Reviewed Annually  
+
+1. Purpose  
+This policy ensures that all Dangerous Goods (DG) are handled, stored, and transported in compliance with international, national, and local regulations, such as:
+• IATA Dangerous Goods Regulations (DGR)
+• IMDG Code (for maritime transport)
+• ADR (road transport in Europe)
+• DOT Title 49 CFR (U.S.)
+• UAE Civil Aviation & Land Transport Rules
+
+It aims to protect life, property, and the environment.
+
+2. Classification of Dangerous Goods  
+Dangerous Goods are categorized into the following classes:
+
+• Class 1 – Explosives  
+• Class 2 – Gases (compressed, liquefied, or dissolved under pressure)  
+• Class 3 – Flammable Liquids  
+• Class 4 – Flammable Solids  
+• Class 5 – Oxidizers and Organic Peroxides  
+• Class 6 – Toxic and Infectious Substances  
+• Class 7 – Radioactive Material  
+• Class 8 – Corrosives  
+• Class 9 – Miscellaneous Dangerous Goods (e.g., lithium batteries, dry ice)
+
+Each class has specific storage, packaging, and transport requirements.
+
+3. Authorized Personnel and Training  
+Only trained and certified personnel are permitted to handle DG shipments.
+
+• All DG handlers must complete an IATA/IMDG-recognized course  
+• Certification must be renewed every 2 years  
+• Records of training must be retained for 3 years  
+• Warehouse, documentation, and driving staff must undergo role-specific training
+
+4. Acceptance Procedure  
+No DG shipment may be accepted unless:
+
+• DG Declaration Form is signed by the shipper  
+• UN numbers and proper shipping names are clearly identified  
+• Packaging is UN-certified and compliant with performance tests  
+• Labels, marks, and documentation meet IATA DGR Section 8 and 10
+
+Each shipment is checked against the latest IATA DGR table.
+
+5. Packaging & Labeling Requirements  
+• Use UN-certified packaging with appropriate performance test codes  
+• Combination packaging required for liquid corrosives  
+• Orientation arrows required for liquids  
+• Lithium battery shipments must follow IATA PI 965–970  
+• Radioactive shipments must display category I–III labels and transport index
+
+6. Documentation  
+• Dangerous Goods Declaration (DGD) signed by trained personnel  
+• Air Waybill (AWB) or Bill of Lading must include DG handling notes  
+• Emergency contact information must be provided on the DGD  
+• For lithium batteries: Include MSDS and UN38.3 compliance certificate
+
+7. Segregation and Storage  
+• Flammable liquids (Class 3) must not be stored with oxidizers (Class 5)  
+• Radioactive (Class 7) must be isolated from populated areas  
+• Corrosives (Class 8) must not share storage with Class 1 or Class 4  
+• Class 2 gases must be stored in ventilated areas with leak detection sensors
+
+Use the DG Compatibility Table for proper segregation planning.
+
+8. Loading and Transport  
+• Vehicles transporting DG must be placarded with appropriate hazard labels  
+• Drivers must carry Transport Emergency Cards (TREM cards)  
+• For air freight: Use cargo aircraft only labels where applicable  
+• For sea freight: Container packing certificates must be signed  
+• DG load plans must avoid mixed storage unless documented
+
+9. Emergency Response  
+• Maintain access to the Emergency Response Guidebook (ERG)  
+• DG spill kits must be available in all DG-designated areas  
+• In the event of a leak:
+    • Evacuate personnel  
+    • Isolate the area  
+    • Notify HSSE and local authorities  
+    • Complete DG Incident Report within 24 hours
+
+10. Inspection & Audit  
+• Quarterly DG compliance audits by HSSE team  
+• All records must be maintained for a minimum of 5 years  
+• Any discrepancies must result in immediate shipment hold  
+• Violations can lead to disciplinary action, license suspension, or legal action
+
+11. Non-Compliance  
+Failure to comply with this policy will result in:
+• Re-training requirement  
+• Written warning or suspension of DG privileges  
+• Reporting to regulatory authorities for severe breaches
+
+12. References  
+• IATA Dangerous Goods Regulations 2024  
+• IMDG Code Amendment 41-22  
+• UAE Civil Aviation Authority Regulations  
+• OSHA Hazard Communication Standard  
+• DOT 49 CFR Parts 100–185  
